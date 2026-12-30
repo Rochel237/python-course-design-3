@@ -38,11 +38,11 @@ This program draws a dynamic beating heart curve based on mathematical formulas.
 > ```
 
 ## 5. File
-- `heart_animation.py`
+- `heart.py`
 
 ## 6. How to Run
 1. Make sure required libraries are installed.
 2. Open terminal in project directory.
 3. Execute script:
 ```bash
-python heart_animation.py
+python heart.py
